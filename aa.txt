@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Game của tôi</title>
+</head>
+<body style="text-align:center; background:pink;">
+
+    <h1>🎮 GAME CỦA TÔI</h1>
+
+    <h2>Chào mừng bạn!</h2>
+
+    <button onclick="alert('Bạn đã bắt đầu chơi!')">
+        BẮT ĐẦU
+    </button>
+
+</body>
+</html>
